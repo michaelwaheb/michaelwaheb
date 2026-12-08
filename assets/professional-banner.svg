@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Michael Reda Waheb — Hands-on Quality Engineering Leader</title>
+<desc id="desc">Professional engineering banner in navy and teal.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#142E46"/><stop offset="100%" stop-color="#0B1928"/></linearGradient><clipPath id="clip"><rect width="1200" height="350" rx="18"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1200" height="350" fill="url(#bg)"/>
+<g fill="none" stroke="#75BCBF" stroke-width="1.5" opacity=".21"><path d="M1060 -40 L860 350 M1110 -40 L910 350 M1160 -40 L960 350 M1210 -40 L1010 350 M1260 -40 L1060 350 M1310 -40 L1110 350"/></g>
+<g stroke="#66C8C1" stroke-width="2" fill="#142E46" opacity=".7"><path d="M1040 85 L1118 145 L1040 205 L960 145 Z M1040 205 V272 M1118 145 H1170" fill="none"/><circle cx="1040" cy="85" r="8"/><circle cx="1118" cy="145" r="8"/><circle cx="1040" cy="205" r="8"/><circle cx="960" cy="145" r="8"/><circle cx="1040" cy="272" r="5"/></g>
+<rect x="54" y="48" width="7" height="254" rx="3.5" fill="#48B7B0"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="89" y="82" fill="#78D9CB" font-size="20" font-weight="700" letter-spacing="3">QUALITY ENGINEERING</text><text x="86" y="158" fill="#FFFFFF" font-size="59" font-weight="700">Michael Reda Waheb</text><text x="89" y="211" fill="#D7E4EF" font-size="31">Hands-on Quality Engineering Leader</text><path d="M90 239 H810" stroke="#6A8A9C" opacity=".6"/><text x="89" y="281" fill="#B4C8D8" font-size="23">Architecture · Automation · Leadership · AI</text></g></g></svg>
