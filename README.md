@@ -8,6 +8,8 @@
 
 Cairo, Egypt · Interested in international engineering collaboration
 
+**Email:** [michael.waheb@hotmail.com](mailto:michael.waheb@hotmail.com)
+
 ## About me
 
 Hands-on Quality Engineering Leader with deep technical expertise and 15+ years of experience across software development, enterprise systems, production support, and quality engineering, including 9+ years in software testing and quality assurance.
@@ -62,4 +64,4 @@ I believe effective quality engineering combines clean architecture, reliable au
 
 ## Connect with me
 
-[LinkedIn — Michael Reda Waheb](https://www.linkedin.com/in/michael-waheeb-52973172) · [GitHub](https://github.com/michaelwaheb)
+[LinkedIn — Michael Reda Waheb](https://www.linkedin.com/in/michael-waheeb-52973172) · [GitHub](https://github.com/michaelwaheb) · [Email me](mailto:michael.waheb@hotmail.com)

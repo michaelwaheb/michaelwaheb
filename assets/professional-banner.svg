@@ -1,9 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
 <title id="title">Michael Reda Waheb — Hands-on Quality Engineering Leader</title>
-<desc id="desc">Professional engineering banner in navy and teal.</desc>
+<desc id="desc">Professional engineering banner in navy and teal with softly animated network signals. Name and title remain stationary.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#142E46"/><stop offset="100%" stop-color="#0B1928"/></linearGradient><clipPath id="clip"><rect width="1200" height="350" rx="18"/></clipPath></defs>
+<style>
+  .signal-flow {
+    stroke-dasharray: 13 230;
+    stroke-dashoffset: 243;
+    animation: signal 5s linear infinite;
+  }
+  .signal-echo {
+    animation-delay: -2.5s;
+  }
+  .node-pulse {
+    opacity: .12;
+    animation: pulse 3.6s ease-in-out infinite;
+  }
+  .node-pulse-late {
+    animation-delay: -1.8s;
+  }
+  .accent-pulse {
+    opacity: .18;
+    animation: accent 4s ease-in-out infinite;
+  }
+  @keyframes signal {
+    from { stroke-dashoffset: 243; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: .12; stroke-width: 1.5; }
+    50% { opacity: .66; stroke-width: 3; }
+  }
+  @keyframes accent {
+    0%, 100% { opacity: .10; }
+    50% { opacity: .40; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .signal-flow, .node-pulse, .accent-pulse { animation: none; }
+    .signal-flow { visibility: hidden; }
+    .node-pulse, .accent-pulse { opacity: .12; }
+  }
+</style>
 <g clip-path="url(#clip)"><rect width="1200" height="350" fill="url(#bg)"/>
 <g fill="none" stroke="#75BCBF" stroke-width="1.5" opacity=".21"><path d="M1060 -40 L860 350 M1110 -40 L910 350 M1160 -40 L960 350 M1210 -40 L1010 350 M1260 -40 L1060 350 M1310 -40 L1110 350"/></g>
 <g stroke="#66C8C1" stroke-width="2" fill="#142E46" opacity=".7"><path d="M1040 85 L1118 145 L1040 205 L960 145 Z M1040 205 V272 M1118 145 H1170" fill="none"/><circle cx="1040" cy="85" r="8"/><circle cx="1118" cy="145" r="8"/><circle cx="1040" cy="205" r="8"/><circle cx="960" cy="145" r="8"/><circle cx="1040" cy="272" r="5"/></g>
+<g fill="none" stroke="#B0FFF0" stroke-width="3" stroke-linecap="round" opacity=".85" aria-hidden="true">
+  <path class="signal-flow" pathLength="243" d="M960 145 L1040 85 L1118 145 L1170 145"/>
+  <path class="signal-flow signal-echo" pathLength="243" d="M1118 145 L1040 205 L960 145"/>
+  <path class="signal-flow signal-echo" pathLength="243" d="M1040 205 V272"/>
+</g>
+<g fill="none" stroke="#78D9CB" aria-hidden="true">
+  <circle class="node-pulse" cx="1040" cy="85" r="15"/>
+  <circle class="node-pulse node-pulse-late" cx="1118" cy="145" r="15"/>
+  <circle class="node-pulse" cx="1040" cy="205" r="15"/>
+  <circle class="node-pulse node-pulse-late" cx="960" cy="145" r="15"/>
+</g>
+<rect class="accent-pulse" x="49" y="48" width="17" height="254" rx="8" fill="#48B7B0" aria-hidden="true"/>
 <rect x="54" y="48" width="7" height="254" rx="3.5" fill="#48B7B0"/>
 <g font-family="Arial, Helvetica, sans-serif"><text x="89" y="82" fill="#78D9CB" font-size="20" font-weight="700" letter-spacing="3">QUALITY ENGINEERING</text><text x="86" y="158" fill="#FFFFFF" font-size="59" font-weight="700">Michael Reda Waheb</text><text x="89" y="211" fill="#D7E4EF" font-size="31">Hands-on Quality Engineering Leader</text><path d="M90 239 H810" stroke="#6A8A9C" opacity=".6"/><text x="89" y="281" fill="#B4C8D8" font-size="23">Architecture · Automation · Leadership · AI</text></g></g></svg>
